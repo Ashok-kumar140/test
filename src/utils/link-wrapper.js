@@ -1,9 +1,10 @@
 var deeplinkIfPossible = (webUrl) => {
-
+    const urlObj = new URL(webUrl);
+    const deep_link_value = urlObj?.searchParams?.get('deep_link_value');
     if (window.appDeeplink &&
         window.appDeeplink.openDeeplink &&
         typeof window.appDeeplink.openDeeplink === 'function') {
-        window.appDeeplink.openDeeplink(webUrl);
+        window.appDeeplink.openDeeplink(deep_link_value);
         return false;
     } else if (window.webkit &&
         window.webkit.messageHandlers &&

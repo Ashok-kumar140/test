@@ -283,7 +283,7 @@ function App() {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             <div 
-              onClick={() => handleExternalLink('practo://consumer/consult/payment?problem_area_id=15')}
+              onClick={() => handleExternalLink('https://pract.onelink.me/TNTP?af_web_dp=https%3A%2F%2Fwww.practo.com&af_xp=custom&pid=Swasth%20Nari&c=Website_Gynac&deep_link_value=practo%3A%2F%2Fconsumer%2Fconsult%2Fpayment%3Fproblem_area_id%3D16%26is_instant%3Dtrue%26utm_source%3Dswasthnari%26utm_medium%3Dwebsite%26utm_campaign%3Dgynac%26utm_expiry%3D7&af_dp=Practo%3A%2F%2F')}
               className="cursor-pointer group"
             >
               <img 
@@ -294,7 +294,7 @@ function App() {
             </div>
 
             <div 
-              onClick={() => handleExternalLink('practo://consumer/consult/payment?problem_area_id=18')}
+              onClick={() => handleExternalLink('https://pract.onelink.me/TNTP?af_xp=custom&pid=Swasth%20Nari&c=Website_Nutri&deep_link_value=practo%3A%2F%2Fconsumer%2Fconsult%2Fpayment%3Fproblem_area_id%3D18%26is_instant%3Dtrue%26utm_source%3Dswasthnari%26utm_medium%3Dnutri%26utm_campaign%3Dwebsite_nutri%26utm_expiry%3D7&af_dp=Practo%3A%2F%2F')}
               className="cursor-pointer group"
             >
               <img 
@@ -305,7 +305,7 @@ function App() {
             </div>
 
             <div 
-              onClick={() => handleExternalLink('practo://consumer/consult/payment?problem_area_id=17')}
+              onClick={() => handleExternalLink('https://pract.onelink.me/TNTP?af_web_dp=https%3A%2F%2Fwww.practo.com&af_xp=custom&pid=Swasth%20Nari&c=Website_Pedia&deep_link_value=practo%3A%2F%2Fconsumer%2Fconsult%2Fpayment%3Fproblem_area_id%3D17%26is_instant%3Dtrue%26utm_source%3Dswasthnari%26utm_medium%3Dwebsite%26utm_campaign%3Dpedia%26utm_expiry%3D7&af_dp=Practo%3A%2F%2F')}
               className="cursor-pointer group"
             >
               <img 
@@ -316,7 +316,7 @@ function App() {
             </div>
 
             <div 
-              onClick={() => handleExternalLink('practo://consumer/consult/payment?problem_area_id=22')}
+              onClick={() => handleExternalLink('https://pract.onelink.me/TNTP?af_xp=custom&pid=Swasth%20Nari&c=Website_Nutri&deep_link_value=practo%3A%2F%2Fconsumer%2Fconsult%2Fpayment%3Fproblem_area_id%3D18%26is_instant%3Dtrue%26utm_source%3Dswasthnari%26utm_medium%3Dnutri%26utm_campaign%3Dwebsite_nutri%26utm_expiry%3D7&af_dp=Practo%3A%2F%2F')}
               className="cursor-pointer group"
             >
               <img 
